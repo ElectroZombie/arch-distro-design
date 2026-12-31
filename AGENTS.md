@@ -68,12 +68,18 @@ scope, verify, close and resume them all the same way:
 
 ## The free edition
 
-This branch ships the **method**: the nine `SKILL.md` files with their
-decisions, gates, checklists and scope boundaries — frozen, with no further
-updates. The long-form reference material and the helper scripts ship with the
-maintained pack on
+This branch ships the **method + essentials**: the nine `SKILL.md` files with
+their decisions, gates, checklists and scope boundaries, plus basic troubleshooting
+guides for the three core skills (router, ISO builder, QEMU gate) and a
+getting-started tutorial. This ensures the free edition is usable on its own.
+
+The **advanced** material ships with the maintained pack on
 [Agensi.io](https://www.agensi.io/skills/arch-distro-design-iso-appliance-harness)
-($25 for the set, $5 per skill; the router and the pitfalls catalog are free).
+($25 for the set, $5 per skill; the router and the pitfalls catalog are free):
+the helper scripts (`build.sh`, `payload.sh`, `load-manifest.sh`), the remaining
+6 troubleshooting guides, all validation checklists, the architecture and agent
+integration docs, the compatibility matrix, the test suite, and CI.
+
 Each skill names exactly what it is missing and where to get it.
 
 ## Rules

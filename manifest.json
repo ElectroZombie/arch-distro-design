@@ -1,0 +1,92 @@
+{
+  "name": "arch-distro-design",
+  "version": "2.0.0",
+  "description": "A governed harness of nine skills for building Arch Linux ISOs, .img appliances, and offline signed pacman repositories",
+  "author": "ElectroZombie",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ElectroZombie/arch-distro-design.git"
+  },
+  "skills": [
+    {
+      "name": "arch-distro-design",
+      "path": "skills/arch-distro-design/SKILL.md",
+      "role": "router",
+      "description": "Router and root skill for designing Arch Linux distributions"
+    },
+    {
+      "name": "arch-iso-builder",
+      "path": "skills/arch-iso-builder/SKILL.md",
+      "role": "builder",
+      "description": "Builds bootable Arch Linux ISOs using archiso"
+    },
+    {
+      "name": "arch-appliance-img",
+      "path": "skills/arch-appliance-img/SKILL.md",
+      "role": "builder",
+      "description": "Builds persistent .img appliances with EFI+SYS+DATA partitions"
+    },
+    {
+      "name": "arch-frozen-repo",
+      "path": "skills/arch-frozen-repo/SKILL.md",
+      "role": "builder",
+      "description": "Creates and maintains a frozen (offline, signed) pacman repository"
+    },
+    {
+      "name": "arch-payload-manifest",
+      "path": "skills/arch-payload-manifest/SKILL.md",
+      "role": "builder",
+      "description": "Parse and materialize app payloads from their own repositories"
+    },
+    {
+      "name": "arch-desktop-layers",
+      "path": "skills/arch-desktop-layers/SKILL.md",
+      "role": "configurator",
+      "description": "General desktop layer definitions for Arch Linux live ISOs and appliances"
+    },
+    {
+      "name": "arch-qemu-validation",
+      "path": "skills/arch-qemu-validation/SKILL.md",
+      "role": "validator",
+      "description": "Harness de pruebas automatizables en QEMU para ISO y .img appliances"
+    },
+    {
+      "name": "arch-hardware-handler",
+      "path": "skills/arch-hardware-handler/SKILL.md",
+      "role": "validator",
+      "description": "Handles direct Arch Linux hardware interactions: USB writing, disk partitioning verification"
+    },
+    {
+      "name": "arch-archlinux-pitfalls",
+      "path": "skills/arch-archlinux-pitfalls/SKILL.md",
+      "role": "knowledge",
+      "description": "Triage and resolve Arch Linux issues with pacman, systemd, and rolling-release best practices"
+    }
+  ],
+  "compatibility": {
+    "archiso": "91-1",
+    "pacman": "7.x",
+    "node": ">=18.0.0",
+    "bats": ">=1.9.0"
+  },
+  "contract_version": "1.0.0",
+  "checksums": {
+    "algorithm": "sha256",
+    "file": "dist/SHA256SUMS"
+  },
+  "keywords": [
+    "arch-linux",
+    "iso-builder",
+    "appliance",
+    "pacman",
+    "ai-agent",
+    "skill-pack",
+    "archiso"
+  ],
+  "category": "system administration",
+  "homepage": "https://github.com/ElectroZombie/arch-distro-design",
+  "bugs": {
+    "url": "https://github.com/ElectroZombie/arch-distro-design/issues"
+  }
+}
